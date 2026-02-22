@@ -1,0 +1,7 @@
+reflex==0.7.6
+python-dotenv
+sqlmodel
+passlib
+python-jose[cryptography]
+emails
+google-auth

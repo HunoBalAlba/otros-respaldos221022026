@@ -1,0 +1,10 @@
+from sqlmodel import create_engine, Session
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+engine = create_engine(os.getenv("DATABASE_URL"))
+
+def get_session():
+    return Session(engine)

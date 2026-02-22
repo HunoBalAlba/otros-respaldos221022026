@@ -1,0 +1,7 @@
+
+reflex==0.7.6
+
+sqlmodel
+psycopg2-binary
+aiosmtplib
+python-jose[cryptography]

@@ -1,0 +1,6 @@
+reflex==0.7.5
+google-auth[requests]
+
+python-dotenv==1.0.0
+python-jose==3.3.0
+passlib==1.7.4

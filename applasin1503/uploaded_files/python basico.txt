@@ -1,0 +1,262 @@
+﻿Indice general
+Pr´ologo v
+Prefacio vii
+Lista de Colaboradores xiii
+1. El Camino del Programa 1
+1.1. El lenguaje de programaci´on Python . . . . . . . . . . . . . . . 1
+1.2. ¿Qu´e es un programa? . . . . . . . . . . . . . . . . . . . . . . . 3
+1.3. ¿Qu´e es la depuraci´on (debugging)? . . . . . . . . . . . . . . . . 4
+1.4. Lenguajes formales y lenguajes naturales . . . . . . . . . . . . . 6
+1.5. El primer programa . . . . . . . . . . . . . . . . . . . . . . . . . 8
+1.6. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+2. Variables, expresiones y sentencias 11
+2.1. Valores y tipos . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+2.2. Variables . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+2.3. Nombres de variables y palabras reservadas . . . . . . . . . . . 13
+2.4. Sentencias . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+2.5. Evaluar expresiones . . . . . . . . . . . . . . . . . . . . . . . . . 15
+2.6. Operadores y expresiones . . . . . . . . . . . . . . . . . . . . . 16
+xviii ´Indice general
+2.7. El orden de las operaciones . . . . . . . . . . . . . . . . . . . . 17
+2.8. Las operaciones sobre cadenas . . . . . . . . . . . . . . . . . . . 17
+2.9. Composici´on . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+2.10. Los comentarios . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+2.11. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+3. Funciones 21
+3.1. Llamadas a funciones . . . . . . . . . . . . . . . . . . . . . . . . 21
+3.2. Conversi´on de tipos . . . . . . . . . . . . . . . . . . . . . . . . . 22
+3.3. Coerci´on de tipos . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+3.4. Funciones matem´aticas . . . . . . . . . . . . . . . . . . . . . . . 23
+3.5. Composici´on . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
+3.6. Anadir ˜ funciones nuevas . . . . . . . . . . . . . . . . . . . . . . 24
+3.7. Las definiciones y el uso . . . . . . . . . . . . . . . . . . . . . . 26
+3.8. Flujo de ejecuci´on . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+3.9. Par´ametros y argumentos . . . . . . . . . . . . . . . . . . . . . 28
+3.10. Las variables y los par´ametros son locales . . . . . . . . . . . . 29
+3.11. Diagramas de pila . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+3.12. Funciones con resultado . . . . . . . . . . . . . . . . . . . . . . 31
+3.13. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+4. Condicionales y recursividad 35
+4.1. El operador m´odulo . . . . . . . . . . . . . . . . . . . . . . . . . 35
+4.2. Expresiones booleanas . . . . . . . . . . . . . . . . . . . . . . . 36
+4.3. Operadores l´ogicos . . . . . . . . . . . . . . . . . . . . . . . . . 36
+4.4. Ejecuci´on condicional . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.5. Ejecuci´on alternativa . . . . . . . . . . . . . . . . . . . . . . . . 37
+4.6. Condiciones encadenadas . . . . . . . . . . . . . . . . . . . . . . 38
+´Indice general xix
+4.7. Condiciones anidadas . . . . . . . . . . . . . . . . . . . . . . . . 39
+4.8. La sentencia return . . . . . . . . . . . . . . . . . . . . . . . . 40
+4.9. Recursividad . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+4.10. Diagramas de pila para funciones recursivas . . . . . . . . . . . 42
+4.11. Recursividad infinita . . . . . . . . . . . . . . . . . . . . . . . . 43
+4.12. Entrada por teclado . . . . . . . . . . . . . . . . . . . . . . . . 44
+4.13. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 45
+5. Funciones productivas 47
+5.1. Valores de retorno . . . . . . . . . . . . . . . . . . . . . . . . . 47
+5.2. Desarrollo de programas . . . . . . . . . . . . . . . . . . . . . . 48
+5.3. Composici´on . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 51
+5.4. Funciones booleanas . . . . . . . . . . . . . . . . . . . . . . . . 52
+5.5. M´as recursividad . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+5.6. Acto de fe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+5.7. Un ejemplo m´as . . . . . . . . . . . . . . . . . . . . . . . . . . . 56
+5.8. Comprobaci´on de tipos . . . . . . . . . . . . . . . . . . . . . . . 57
+5.9. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 58
+6. Iteraci´on 61
+6.1. Asignaci´on multiple ´ . . . . . . . . . . . . . . . . . . . . . . . . . 61
+6.2. La sentencia while . . . . . . . . . . . . . . . . . . . . . . . . . 62
+6.3. Tablas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 64
+6.4. Tablas de dos dimensiones . . . . . . . . . . . . . . . . . . . . . 66
+6.5. Encapsulado y generalizaci´on . . . . . . . . . . . . . . . . . . . 67
+6.6. M´as encapsulaci´on . . . . . . . . . . . . . . . . . . . . . . . . . 68
+6.7. Variables locales . . . . . . . . . . . . . . . . . . . . . . . . . . 69
+6.8. M´as generalizaci´on . . . . . . . . . . . . . . . . . . . . . . . . . 70
+6.9. Funciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 71
+6.10. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+xx ´Indice general
+7. Cadenas 75
+7.1. Un tipo de datos compuesto . . . . . . . . . . . . . . . . . . . . 75
+7.2. Longitud . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+7.3. Recorrido y el bucle for . . . . . . . . . . . . . . . . . . . . . . 76
+7.4. Porciones de cadenas . . . . . . . . . . . . . . . . . . . . . . . . 78
+7.5. Comparaci´on de cadenas . . . . . . . . . . . . . . . . . . . . . . 78
+7.6. Las cadenas son inmutables . . . . . . . . . . . . . . . . . . . . 79
+7.7. Una funci´on “encuentra” . . . . . . . . . . . . . . . . . . . . . . 80
+7.8. Bucles y conteo . . . . . . . . . . . . . . . . . . . . . . . . . . . 80
+7.9. El m´odulo “string” . . . . . . . . . . . . . . . . . . . . . . . . . 81
+7.10. Clasificaci´on de caracteres . . . . . . . . . . . . . . . . . . . . . 82
+7.11. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83
+8. Listas 85
+8.1. Valores de una lista . . . . . . . . . . . . . . . . . . . . . . . . . 85
+8.2. Acceso a los elementos . . . . . . . . . . . . . . . . . . . . . . . 86
+8.3. Longitud (tamano) ˜ de una lista . . . . . . . . . . . . . . . . . . 87
+8.4. Pertenencia a una lista . . . . . . . . . . . . . . . . . . . . . . . 88
+8.5. Listas y bucles for . . . . . . . . . . . . . . . . . . . . . . . . . 88
+8.6. Operaciones con listas . . . . . . . . . . . . . . . . . . . . . . . 89
+8.7. Porciones (slices) . . . . . . . . . . . . . . . . . . . . . . . . . . 90
+8.8. Las listas son mutables . . . . . . . . . . . . . . . . . . . . . . . 90
+8.9. Borrado en una lista . . . . . . . . . . . . . . . . . . . . . . . . 91
+8.10. Objetos y valores . . . . . . . . . . . . . . . . . . . . . . . . . . 91
+8.11. Alias (poner sobrenombres) . . . . . . . . . . . . . . . . . . . . 92
+8.12. Clonar listas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 93
+8.13. Listas como par´ameteros . . . . . . . . . . . . . . . . . . . . . . 94
+8.14. Listas anidadas . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+´Indice general xxi
+8.15. Matrices . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 95
+8.16. Cadenas y listas . . . . . . . . . . . . . . . . . . . . . . . . . . . 96
+8.17. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97
+9. Tuplas 99
+9.1. Mutabilidad y tuplas . . . . . . . . . . . . . . . . . . . . . . . . 99
+9.2. Asignaci´on de tuplas . . . . . . . . . . . . . . . . . . . . . . . . 100
+9.3. Tuplas como valor de retorno . . . . . . . . . . . . . . . . . . . 101
+9.4. Numeros ´ aleatorios . . . . . . . . . . . . . . . . . . . . . . . . . 101
+9.5. Lista de numeros ´ aleatorios . . . . . . . . . . . . . . . . . . . . 102
+9.6. Conteo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 103
+9.7. Muchos baldes . . . . . . . . . . . . . . . . . . . . . . . . . . . 104
+9.8. Una soluci´on en una sola pasada . . . . . . . . . . . . . . . . . 106
+9.9. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 107
+10.Diccionarios 109
+10.1. Operaciones sobre diccionarios . . . . . . . . . . . . . . . . . . . 110
+10.2. M´etodos del diccionario . . . . . . . . . . . . . . . . . . . . . . 111
+10.3. Asignaci´on de alias y copiado . . . . . . . . . . . . . . . . . . . 112
+10.4. Matrices dispersas . . . . . . . . . . . . . . . . . . . . . . . . . 112
+10.5. Pistas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 113
+10.6. Enteros largos . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115
+10.7. Contar letras . . . . . . . . . . . . . . . . . . . . . . . . . . . . 116
+10.8. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 116
+11.Archivos y excepciones 119
+11.1. Archivos de texto . . . . . . . . . . . . . . . . . . . . . . . . . . 121
+11.2. Escribir variables . . . . . . . . . . . . . . . . . . . . . . . . . . 123
+11.3. Directorios . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 125
+xxii ´Indice general
+11.4. Encurtido . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 125
+11.5. Excepciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 126
+11.6. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 128
+12.Clases y objetos 131
+12.1. Tipos compuestos definidos por el usuario . . . . . . . . . . . . 131
+12.2. Atributos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 132
+12.3. Instancias como par´ametro . . . . . . . . . . . . . . . . . . . . . 133
+12.4. Mismidad . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 134
+12.5. Rect´angulos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135
+12.6. Instancias como valores de retorno . . . . . . . . . . . . . . . . 136
+12.7. Los objetos son mudables . . . . . . . . . . . . . . . . . . . . . 136
+12.8. Copiado . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 137
+12.9. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 139
+13.Clases y funciones 141
+13.1. Hora . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 141
+13.2. Funciones puras . . . . . . . . . . . . . . . . . . . . . . . . . . . 142
+13.3. Modificadores . . . . . . . . . . . . . . . . . . . . . . . . . . . . 143
+13.4. ¿Qu´e es mejor? . . . . . . . . . . . . . . . . . . . . . . . . . . . 144
+13.5. Desarrollo de prototipos frente a planificaci´on . . . . . . . . . . 145
+13.6. Generalizaci´on . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
+13.7. Algoritmos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
+13.8. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 147
+14.Clases y m´etodos 149
+14.1. Caracter´ısticas de la orientaci´on a objetos . . . . . . . . . . . . 149
+14.2. imprimeHora . . . . . . . . . . . . . . . . . . . . . . . . . . . . 150
+14.3. Otro ejemplo . . . . . . . . . . . . . . . . . . . . . . . . . . . . 151
+´Indice general xxiii
+14.4. Un ejemplo m´as complicado . . . . . . . . . . . . . . . . . . . . 152
+14.5. Argumentos opcionales . . . . . . . . . . . . . . . . . . . . . . . 153
+14.6. El m´etodo de inicializaci´on . . . . . . . . . . . . . . . . . . . . . 154
+14.7. Revisi´on de los Puntos . . . . . . . . . . . . . . . . . . . . . . . 155
+14.8. Sobrecarga de operadores . . . . . . . . . . . . . . . . . . . . . 156
+14.9. Polimorfismo . . . . . . . . . . . . . . . . . . . . . . . . . . . . 158
+14.10. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160
+15.Conjuntos de objetos 161
+15.1. Composici´on . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
+15.2. Objetos Carta . . . . . . . . . . . . . . . . . . . . . . . . . . . . 161
+15.3. Atributos de clase y el m´etodo str . . . . . . . . . . . . . . 163
+15.4. Comparaci´on de naipes . . . . . . . . . . . . . . . . . . . . . . . 164
+15.5. Mazos de naipes . . . . . . . . . . . . . . . . . . . . . . . . . . 165
+15.6. Impresi´on del mazo de naipes . . . . . . . . . . . . . . . . . . . 166
+15.7. Barajar el mazo . . . . . . . . . . . . . . . . . . . . . . . . . . . 167
+15.8. Eliminaci´on y reparto de los naipes . . . . . . . . . . . . . . . . 168
+15.9. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 169
+16.Herencia 171
+16.1. Herencia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 171
+16.2. Una mano de cartas . . . . . . . . . . . . . . . . . . . . . . . . 172
+16.3. El reparto de los naipes . . . . . . . . . . . . . . . . . . . . . . 173
+16.4. Mostremos la mano . . . . . . . . . . . . . . . . . . . . . . . . . 174
+16.5. La clase JuegoDeCartas . . . . . . . . . . . . . . . . . . . . . . 175
+16.6. La clase ManoDeLaMona . . . . . . . . . . . . . . . . . . . . . . . 176
+16.7. La clase JuegoDeLaMona . . . . . . . . . . . . . . . . . . . . . . 177
+16.8. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 181
+xxiv ´Indice general
+17.Listas enlazadas 183
+17.1. Referencias incrustadas . . . . . . . . . . . . . . . . . . . . . . . 183
+17.2. La clase Nodo . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183
+17.3. Listas como colecciones . . . . . . . . . . . . . . . . . . . . . . . 185
+17.4. Listas y recursividad . . . . . . . . . . . . . . . . . . . . . . . . 186
+17.5. Listas infinitas . . . . . . . . . . . . . . . . . . . . . . . . . . . 187
+17.6. Teorema fundamental de la ambiguedad ¨ . . . . . . . . . . . . . 188
+17.7. Modificar listas . . . . . . . . . . . . . . . . . . . . . . . . . . . 189
+17.8. Envoltorios y ayudantes . . . . . . . . . . . . . . . . . . . . . . 190
+17.9. La clase ListaEnlazada . . . . . . . . . . . . . . . . . . . . . . 190
+17.10. Invariantes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 191
+17.11. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192
+18.Pilas 195
+18.1. Tipos abstractos de datos . . . . . . . . . . . . . . . . . . . . . 195
+18.2. El TAD Pila . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 196
+18.3. C´omo implementar pilas con listas de Python . . . . . . . . . . 196
+18.4. Uso de push y pop . . . . . . . . . . . . . . . . . . . . . . . . . 197
+18.5. Usar una pila para evaluar postfijo . . . . . . . . . . . . . . . . 198
+18.6. An´alisis sint´actico . . . . . . . . . . . . . . . . . . . . . . . . . . 199
+18.7. Evaluar un postfijo . . . . . . . . . . . . . . . . . . . . . . . . . 199
+18.8. Clientes y proveedores . . . . . . . . . . . . . . . . . . . . . . . 200
+18.9. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 201
+19.Colas 203
+19.1. El TAD Cola . . . . . . . . . . . . . . . . . . . . . . . . . . . . 203
+19.2. Cola Enlazada . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+19.3. Rendimiento t´ıpico . . . . . . . . . . . . . . . . . . . . . . . . . 205
+´Indice general xxv
+19.4. Cola Enlazada Mejorada . . . . . . . . . . . . . . . . . . . . . . 205
+19.5. Cola priorizada . . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+19.6. La clase Golfista . . . . . . . . . . . . . . . . . . . . . . . . . 209
+19.7. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 210
+20.Arb ´ oles 211
+20.1. Crear arb ´ oles . . . . . . . . . . . . . . . . . . . . . . . . . . . . 212
+20.2. Recorrer arb ´ oles . . . . . . . . . . . . . . . . . . . . . . . . . . 213
+20.3. Arb ´ oles de expresi´on . . . . . . . . . . . . . . . . . . . . . . . . 213
+20.4. Recorrido de un arb ´ ol . . . . . . . . . . . . . . . . . . . . . . . 214
+20.5. Construir un arb ´ ol de expresi´on . . . . . . . . . . . . . . . . . . 216
+20.6. Manejar errores . . . . . . . . . . . . . . . . . . . . . . . . . . . 220
+20.7. El arb ´ ol de animales . . . . . . . . . . . . . . . . . . . . . . . . 221
+20.8. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 224
+A. Depuraci´on 225
+A.1. Errores de sintaxis . . . . . . . . . . . . . . . . . . . . . . . . . 225
+A.2. Errores en tiempo de ejecuci´on . . . . . . . . . . . . . . . . . . 227
+A.3. Errores sem´anticos . . . . . . . . . . . . . . . . . . . . . . . . . 231
+B. Crear un nuevo tipo de datos 235
+B.1. Multiplicaci´on de fracciones . . . . . . . . . . . . . . . . . . . . 236
+B.2. Suma de fracciones . . . . . . . . . . . . . . . . . . . . . . . . . 237
+B.3. Algoritmo de Euclides . . . . . . . . . . . . . . . . . . . . . . . 238
+B.4. Comparar fracciones . . . . . . . . . . . . . . . . . . . . . . . . 239
+B.5. Forzando la m´aquina . . . . . . . . . . . . . . . . . . . . . . . . 240
+B.6. Glosario . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 241
+xxvi ´Indice general
+C. Listados Completos de Python 243
+C.1. Clase Punto . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 243
+C.2. Clase Hora . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 244
+C.3. Cartas, mazos y juegos . . . . . . . . . . . . . . . . . . . . . . . 245
+C.4. Lists Enlazadas . . . . . . . . . . . . . . . . . . . . . . . . . . . 249
+C.5. Clase Pila . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250
+C.6. Colas y colas priorizadas . . . . . . . . . . . . . . . . . . . . . . 251
+C.7. Arb ´ oles . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 253
+C.8. Arb ´ oles de expresi´on . . . . . . . . . . . . . . . . . . . . . . . . 254
+C.9. Adivina el animal . . . . . . . . . . . . . . . . . . . . . . . . . . 255
+C.10. Fraction class . . . . . . . . . . . . . . . . . . . . . . . . . . . 256
+D. Lecturas recomendadas 259
+D.1. Libros y sitios web sobre Python . . . . . . . . . . . . . . . . . 260
+D.2. Libros recomendados sobre inform´atica en general . . . . . . . . 261
+E. GNU Free Documentation License 263
+E.1. Applicability and Definitions . . . . . . . . . . . . . . . . . . . 264
+E.2. Verbatim Copying . . . . . . . . . . . . . . . . . . . . . . . . . 265
+E.3. Copying in Quantity . . . . . . . . . . . . . . . . . . . . . . . . 265
+E.4. Modifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . 266
+E.5. Combining Documents . . . . . . . . . . . . . . . . . . . . . . . 268
+E.6. Collections of Documents . . . . . . . . . . . . . . . . . . . . . 269
+E.7. Aggregation with Independent Works . . . . . . . . . . . . . . . 269
+E.8. Translation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 269
+E.9. Termination . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 270
+E.10. Future Revisions of This License . . . . . . . . . . . . . . . . . 270
+E.11. Addendum: How to Use This License for Your Documents . . . 270
